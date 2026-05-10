@@ -1,0 +1,159 @@
+.credits-card {
+  width: 100%;
+  max-width: 900px;
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid #eef2f6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+  font-family: 'Inter', sans-serif;
+}
+
+.credits-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 18px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.reset-timer {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.credits-main {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 30px;
+}
+
+.progress-circle-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+}
+
+.progress-svg {
+  transform: rotate(-90deg);
+}
+
+.bg-circle {
+  fill: none;
+  stroke: #f1f5f9;
+  stroke-width: 8;
+}
+
+.active-circle {
+  fill: none;
+  stroke: url(#gradient); 
+  stroke: hsl(197, 81%, 51%);
+  stroke-width: 8;
+  stroke-dasharray: 282;
+  stroke-linecap: round;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.score {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.label {
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.credits-left-text {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.bold-text {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.upgrade-btn {
+  background: #f97316; 
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.referral-box {
+  background: #f8faff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.referral-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.referral-text h4 {
+  margin: 0;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+.referral-text p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.highlight {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.referral-link-input {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  color: #6366f1;
+  cursor: pointer;
+}

@@ -1,0 +1,178 @@
+
+
+.pipeline-wrapper {
+  background-color: #f8fafc; 
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.main-pipeline-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 1200px; 
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid #eef2f6;
+}
+
+.pipeline-container {
+  padding: 30px;
+  background-color: #e2d6d6;
+  font-family: 'Inter', sans-serif;
+}
+
+.pipeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header-info h2 {
+  font-size: 20px;
+  color: #111827;
+  margin: 0;
+}
+
+.header-info p {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.filter-tabs {
+  background: #f3f4f6;
+  padding: 4px;
+  border-radius: 12px;
+  display: flex;
+}
+
+.tab {
+  padding: 8px 16px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.tab.active {
+  background: white;
+  color: #111827;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.app-row-card {
+  background:rgb(247, 245, 245);
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  position: relative;
+  overflow: hidden;
+}
+
+.app-main-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+}
+
+.app-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.app-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.app-info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #111827;
+}
+
+.app-info p {
+  margin: 4px 0 0;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+.app-middle {
+  text-align: right;
+  flex-grow: 1;
+  margin-right: 40px;
+}
+
+.track-name {
+  font-size: 12px;
+  color: #9ca3af;
+  margin: 0;
+}
+
+.stage-name {
+  font-size: 14px;
+  color: #111827;
+  margin-top: 4px;
+}
+
+.app-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.status-badge {
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+.status-badge.active {
+  color: #2563eb;
+}
+
+.status-badge.offered {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.status-badge.rejected {
+  color: #dc5959;
+}
+
+.arrow {
+  color:grey;
+  font-size: 20px;
+  cursor: pointer;
+}
+.app-progress-line-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 7px;
+  background: #f3f4f6;
+}
+
+.app-progress-line {
+  height: 100%;
+  transition: width 0.4s ease;
+}

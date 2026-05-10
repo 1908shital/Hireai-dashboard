@@ -1,0 +1,245 @@
+.sidebar {
+    width: 20vw;
+    flex-shrink: 0;  
+    height: 100vh;
+    padding: 1rem;
+    background-color: black;
+    color: gray;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.divider {
+    border: none;
+    height: 1px;
+    background-color: #1f2a3a;
+    margin: 12px 0;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 2px;
+}
+
+.sidebar p {
+    margin: 0;
+    font-size: 11px;
+    color: gray;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    height: 300px;
+    overflow-y: auto;   
+    overflow-x: hidden; 
+}
+
+.menu .menu-item {
+    display: flex;
+    width: 100%;
+    margin: 4px 5px 4px 5px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.menu-states {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 20px;
+    color: white;
+    background-color: green;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size:x-small;
+}
+.icon {
+    margin-right: 8px;
+}
+
+.go-premium {
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    margin-top: auto; 
+}
+
+.go-premium h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #dbe4ff;
+    text-transform: uppercase;
+}
+
+.premium-content h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.4;
+}
+
+.go-premium button {
+    background-color: white;
+    color: #2563eb;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+    display: block;
+    transition: all 0.2s ease;
+}
+
+.go-premium button:hover {
+    background-color: #f0f4ff;
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.App {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+.hireai {
+    width: calc(100% - 80px);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hireai {
+    width: 100%;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-bottom: 1px solid #ddd;
+    background: white;
+}
+
+.left-section,
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.menu-icon,
+.notification {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #6c63ff;
+}
+
+.search {
+    flex: 1;
+    padding: 0 20px;
+}
+
+.search-box {
+    width: 100%;
+    height: 48px;
+    border: 2px solid #6c63ff;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 10px;
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: transparent;
+}
+
+.credits {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    border-radius: 22px;
+    font-size: 14px;
+}
+
+.premium {
+    border: none;
+    background: orange;
+    color: white;
+    padding: 9px 16px;
+    border-radius:22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.premium svg {
+    font-size: 18px;
+}
+
+.profile {
+    width: 42px;
+    height: 42px;
+    background: #6c63ff;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: semi-bold;
+}
+.dropdown-icon {
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
+.right-plannel {
+    margin-left: 20vw;   
+    flex: 1;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
